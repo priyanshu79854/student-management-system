@@ -1,0 +1,6 @@
+{
+  "name": "Student Management System",
+  "description": "A professional full-stack Student Management System featuring student management, interactive dashboards, and statistics with a modern layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
